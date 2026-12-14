@@ -1,0 +1,33 @@
+﻿{
+  "$schema": "http://json.schemastore.org/template",
+  "author": "CleanArchMediatR",
+  "classifications": [ "Web", "WebAPI", "Clean Architecture", "MediatR" ],
+  "identity": "CleanArchMediatR.Template.Net10",
+  "name": "Clean Architecture MediatR .NET 10",
+  "shortName": "cleanarch-mediatr",
+  "tags": {
+    "language": "C#",
+    "type": "project"
+  },
+  "sourceName": "CleanArchMediatR.Template",
+  "preferNameDirectory": true,
+  "guids": [
+    "8d0c49ce-696b-48af-b084-369df18159e8"
+  ],
+  "sources": [
+    {
+      "modifiers": [
+        {
+          "exclude": [
+            "**/[Bb]in/**",
+            "**/[Oo]bj/**",
+            ".template.config/**/*",
+            "**/*.user",
+            ".vs/**/*",
+            ".git/**/*"
+          ]
+        }
+      ]
+    }
+  ]
+}
